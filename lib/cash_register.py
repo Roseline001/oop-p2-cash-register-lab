@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 class CashRegister:
   def __init__(self, discount=0):
     # discount is optional - if none is given it starts at 0
